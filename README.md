@@ -27,26 +27,7 @@ Application mobile Flutter complète pour connecter les producteurs agricoles et
 - Android Studio ou VS Code avec extension Flutter
 - Un émulateur Android/iOS ou un appareil physique
 
-### Étapes
 
-```bash
-# 1. Cloner / extraire le projet
-cd produit_app
-
-# 2. Installer les dépendances
-flutter pub get
-
-# 3. Lancer l'application
-flutter run
-
-# Pour un build APK Android
-flutter build apk --release
-
-# Pour un build iOS (macOS requis)
-flutter build ios --release
-```
-
----
 
 ## 📦 Dépendances principales
 
@@ -102,31 +83,7 @@ lib/
     └── chat_screen.dart
 ```
 
----
 
-## 🔧 Personnalisation
-
-### Changer les données
-Modifiez `lib/data/app_data.dart` pour :
-- Ajouter/modifier des produits
-- Changer les vendeurs
-- Mettre à jour les prix du marché
-
-### Connecter une API réelle
-Remplacez les données statiques dans `app_data.dart` par des appels HTTP :
-```dart
-// Exemple avec http package
-import 'package:http/http.dart' as http;
-
-final response = await http.get(
-  Uri.parse('https://votre-api.com/products'),
-);
-```
-
-### Changer les couleurs
-Modifiez `lib/theme/app_theme.dart` → classe `AppColors`.
-
----
 
 ## 📌 Fonctionnalités
 
